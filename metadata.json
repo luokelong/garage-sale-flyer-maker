@@ -1,0 +1,8 @@
+{
+  "name": "Garage Sale Flyer Maker",
+  "description": "Customize headlines, dates, hours, address, highlights & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
