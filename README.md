@@ -6,6 +6,10 @@
 
 Create charming, print-ready garage sale, yard sale, moving sale, and estate sale flyers in seconds right from your browser—no design software required. **Garage Sale Flyer Maker** pairs hand-crafted vintage home-goods vector illustrations with crisp centered typography, live real-time preview, four curated print themes, and instant US Letter or A4 vector PDF export.
 
+Visit [https://printreadytool.com/tools/garage-sale-flyer-maker](https://printreadytool.com/tools/garage-sale-flyer-maker) to try out online tool.
+
+![Garage Sale Flyer Maker](https://static.printreadytool.com/tool-preview/1798682615586-6s7z2t.png)
+
 ## Key Features
 
 - **100% Vector Illustrated Poster** — Every vintage illustration (wall gallery, pendant lamp, plaid pillows, poppy flower vase, spindle-back chair, rolling bar cart, potted houseplant, and clothing rack) and every line of typography renders as crisp scalable vector graphics so flyers print sharp at any printer DPI.
@@ -19,21 +23,21 @@ Create charming, print-ready garage sale, yard sale, moving sale, and estate sal
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp black-and-white line-art illustrations with bold charcoal sans-serif type | Low-ink home printing, bulk neighborhood copies, and colored paper stock |
-| **Vintage Market** | Pro | Warm cream central medallion with burgundy-maroon headlines, cobalt details, and vintage terracotta, olive & lavender art | Classic weekend garage sales, porch sales, and community bulletin boards |
-| **Sunny Market** | Pro | Soft ivory sheet with butter-cream medallion, burnt terracotta headlines, and deep coastal teal schedule accents | Spring and summer yard sales, block sales, and patio furniture sales |
-| **Classic Navy** | Pro | Cool mist-blue medallion with heritage navy classic serif typography, muted brass accents, and slate-toned illustrations | Estate sales, downsizing events, and upscale neighborhood moving sales |
+| Theme              | Tier | Visual Style                                                                                                              | Best For                                                                 |
+| ------------------ | ---- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| **Ink Saver**      | Free | Crisp black-and-white line-art illustrations with bold charcoal sans-serif type                                           | Low-ink home printing, bulk neighborhood copies, and colored paper stock |
+| **Vintage Market** | Pro  | Warm cream central medallion with burgundy-maroon headlines, cobalt details, and vintage terracotta, olive & lavender art | Classic weekend garage sales, porch sales, and community bulletin boards |
+| **Sunny Market**   | Pro  | Soft ivory sheet with butter-cream medallion, burnt terracotta headlines, and deep coastal teal schedule accents          | Spring and summer yard sales, block sales, and patio furniture sales     |
+| **Classic Navy**   | Pro  | Cool mist-blue medallion with heritage navy classic serif typography, muted brass accents, and slate-toned illustrations  | Estate sales, downsizing events, and upscale neighborhood moving sales   |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier exports using **Ink Saver** include a subtle centered `PrintReadyTool.com` footer credit inside the safe margin; Pro members and Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -52,24 +56,31 @@ Create charming, print-ready garage sale, yard sale, moving sale, and estate sal
 ## Frequently Asked Questions
 
 ### Can I make a Yard Sale, Moving Sale, or Estate Sale flyer?
+
 Yes. Use the **Quick Headline** presets (**Garage Sale**, **Yard Sale**, **Moving Sale**, **Estate Sale**) or type any custom text into **Headline Line 1** and **Headline Line 2**—the display typography automatically sizes itself to fit cleanly inside the illustrated layout.
 
 ### Can I hide the Featured Items or Extra Note lines?
+
 Yes. Both **Featured Items** and **Extra Note** are optional. Simply clear either field and the central headline, dates, hours, and address automatically rebalance into a clean, classic four-block layout.
 
 ### Why is vector PDF better than saving a flyer image?
+
 Unlike PNG or JPG screenshots that can look fuzzy when printed, a 100% vector PDF preserves crisp lines, clean curves, and razor-sharp lettering at any home inkjet or commercial print-shop resolution.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. You can switch freely between **Vintage Market**, **Sunny Market**, and **Classic Navy**, customize all your text, and preview the finished poster in real time before choosing Pro access—or select **Ink Saver** for free export.
 
 ### Does the printed flyer include a watermark?
+
 Free-tier exports using **Ink Saver** include a small, non-intrusive `PrintReadyTool.com` credit centered along the bottom safe margin. Pro members and all Pro themes export with no watermark.
 
 ### Will my flyer details be saved if I close or refresh the page?
+
 Yes. Your customized headline, dates, hours, address, highlights, note, paper size, and selected theme are automatically saved locally in your browser and restored when you return—no account required.
 
 ### What paper works best for outdoor garage sale flyers?
+
 For sturdy posting on neighborhood poles and bulletin boards, print at **100% / Actual Size** on 28–65 lb (105–176 gsm) matte paper or cardstock and place outdoor copies inside clear plastic sheet protectors.
 
 ## Keywords
